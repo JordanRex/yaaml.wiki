@@ -1,0 +1,3 @@
+Welcome to the yaaml wiki!
+
+Personal project to implement my perspective on ML pipelines. Built more from personal experience of having to deal with extremely messed up data, currently yet to migrate the major content i have all around the place. Will be a very slow project but keeping up-to-date on the recent meta concepts/implementations. Kindly drop me a mail if you think you can help contribute to this project or if you have any ideas too!
